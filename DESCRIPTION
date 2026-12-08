@@ -1,0 +1,22 @@
+Package: EiseleYocumWorldPopulation
+Title: Population of Countries from 1950 to 2020
+Version: 0.1.0
+Authors@R: 
+    person("Lauren", "Eisele-Yocum", email = "lkg72@nau.edu",
+           role = c("aut", "cre"))
+Description: Provides a dataset of country populations from 1950 to 2020
+    and a function that plots population over time for one or more
+    countries.It also provides a dataset of World Cup information from 1930-2026.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 4.1.0)
+Imports:
+    dplyr,
+    ggplot2
+Suggests:
+    knitr,
+    rmarkdown
+LazyData: true
+Config/roxygen2/version: 8.1.1

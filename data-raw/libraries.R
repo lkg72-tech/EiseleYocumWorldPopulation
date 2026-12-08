@@ -1,0 +1,6 @@
+library(tidyverse)
+library(rvest)
+library(stringr)
+library(readxl)
+library(viridis)
+library(cowplot)
